@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quetta - Balochistan Explorer</title>
+    <link rel="stylesheet" href="syle.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Balochistan Explorer</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="khuzdar.html">Khuzdar</a></li>
+                <li><a href="kalat.html">Kalat</a></li>
+                <li><a href="quetta.html">Quetta</a></li>
+                <li><a href="gawadar.html">Gwadar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="city-hero" style="background-image: url(dha.jpg)">
+        <div class="city-hero-content container">
+            <h1>Quetta</h1>
+            <p>Fruit Garden of Balochistan</p>
+        </div>
+    </section>
+
+    <section class="content-section container">
+        <h2 class="section-title">Discover Quetta</h2>
+        <div class="two-column">
+            <div class="text-section">
+                <h3>About Quetta</h3>
+                <p>Quetta, the provincial capital of Balochistan, is famously known as the "Fruit Garden of Pakistan" due to its temperate climate and abundant fruit orchards. Located at an altitude of 5,500 feet in a highland valley, Quetta offers pleasant weather throughout the year.</p>
+                <p>The city blends Pashtun, Baloch, and British colonial influences, creating a unique multicultural atmosphere with bustling bazaars and colonial-era architecture.</p>
+            </div>
+            <div class="image-section">
+                <img src="www.jpg" alt="Quetta cityscape">
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Key Attractions</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-mountain"></i>
+                    <h4>Hanna Lake</h4>
+                    <p>Picturesque mountain lake</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-university"></i>
+                    <h4>Quetta Geological Museum</h4>
+                    <p>World-class mineral collection</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-landmark"></i>
+                    <h4>Quetta Cantt</h4>
+                    <p>British colonial architecture</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-apple-alt"></i>
+                    <h4>Fruit Orchards</h4>
+                    <p>Fresh produce markets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section container">
+        <h2 class="section-title">Markets & Cuisine</h2>
+        <div class="two-column">
+            <div class="image-section">
+                <img src="badam.jpg" alt="Quetta market">
+            </div>
+            <div class="text-section">
+                <h3>Vibrant Bazaar Culture</h3>
+                <p>Quetta's famous bazaars like Pashtun Bazaar and Sariab Road offer everything from fresh fruits, dry fruits, and carpets to traditional Pashtun and Balochi handicrafts. The city is particularly famous for its apples, grapes, peaches, and pistachios.</p>
+                <p>Savor authentic Afghan and Balochi cuisine including Chapli Kabab, Sajji, and traditional Pulao at local dhabas that have been serving generations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="two-column">
+                <div class="text-section">
+                    <h3>Natural Beauty</h3>
+                    <p>Surrounded by majestic mountains, Quetta offers stunning viewpoints like Murdar Mountain and Pir Ghaib. The city's temperate climate makes it a perfect summer retreat from the scorching heat of other Pakistani cities.</p>
+                </div>
+                <div class="image-section">
+                    <img src="saji.jpg" alt="Quetta mountains">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <h4>Quetta</h4>
+                <p>Fruit Garden of Balochistan</p>
+            </div>
+            <div>
+                <h4>Explore More</h4>
+                <p><a href="index.html" style="color: #ffd700;">Home</a> | <a href="gwadar.html" style="color: #ffd700;">Gwadar</a></p>
+            </div>
+        </div>
+        <p>&copy; 2026 Balochistan Explorer. All rights reserved.</p>
+    </footer>
+
+    <script>
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

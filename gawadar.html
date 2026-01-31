@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gwadar - Balochistan Explorer</title>
+    <link rel="stylesheet" href="syle.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Balochistan Explorer</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="khuzdar.html">Khuzdar</a></li>
+                <li><a href="kalat.html">Kalat</a></li>
+                <li><a href="quetta.html">Quetta</a></li>
+                <li><a href="gawadar.html">Gwadar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="city-hero" style="background-image: url(./samnder.jpg)">
+        <div class="city-hero-content container">
+            <h1>Gwadar</h1>
+            <p>Gateway to the Future</p>
+        </div>
+    </section>
+
+    <section class="content-section container">
+        <h2 class="section-title">Discover Gwadar</h2>
+        <div class="two-column">
+            <div class="text-section">
+                <h3>About Gwadar</h3>
+                <p>Gwadar, the emerging economic hub of Pakistan, is strategically located at the mouth of the Persian Gulf on the Arabian Sea. This port city is at the center of the China-Pakistan Economic Corridor (CPEC) and is poised to become one of the world's most important deep-sea ports.</p>
+                <p>With its hammerhead-shaped Gwadar Port, pristine beaches, and unique hammerhead island, Gwadar offers breathtaking coastal beauty combined with tremendous economic potential.</p>
+            </div>
+            <div class="image-section">
+                <img src="./bazar.jpg" alt="Gwadar port">
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Key Attractions</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-ship"></i>
+                    <h4>Gwadar Port</h4>
+                    <p>Strategic deep-sea port</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-water"></i>
+                    <h4>Hammerhead Island</h4>
+                    <p>Unique geological formation</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-fish"></i>
+                    <h4>Gwadar Fish Harbour</h4>
+                    <p>Fresh seafood markets</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-umbrella-beach"></i>
+                    <h4>Golden Crescent Beach</p>
+                    <p>Pristine coastline paradise</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section container">
+        <h2 class="section-title">Economic Future</h2>
+        <div class="two-column">
+            <div class="image-section">
+                <img src="images.jpg" alt="Gwadar development">
+            </div>
+            <div class="text-section">
+                <h3>CPEC & Development</h3>
+                <p>Gwadar is undergoing rapid transformation through the China-Pakistan Economic Corridor. The Gwadar Free Zone, International Airport, and modern infrastructure are turning this fishing village into a major commercial hub connecting Asia, Europe, and Africa.</p>
+                <p>The city's strategic location makes it a vital link in global maritime trade routes, with potential to handle massive cargo volumes and become Pakistan's largest port city.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Marine Life & Adventure</h2>
+            <div class="two-column">
+                <div class="text-section">
+                    <h3>Coastal Paradise</h3>
+                    <p>Gwadar offers world-class fishing, scuba diving, and beach activities. The rich marine biodiversity attracts adventure seekers and nature lovers. Local fishermen still use traditional methods, preserving the authentic coastal culture alongside modern development.</p>
+                    <p>Don't miss the famous Gwadar seafood - fresh lobster, king prawns, and hammour fish served straight from the sea.</p>
+                </div>
+                <div class="image-section">
+                    <img src="airport.jpg" alt="Gwadar beach">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <h4>Gwadar</h4>
+                <p>Gateway to the Future</p>
+            </div>
+            <div>
+                <h4>Explore More</h4>
+                <p><a href="index.html" style="color: #ffd700;">Home</a> | <a href="quetta.html" style="color: #ffd700;">Quetta</a></p>
+            </div>
+        </div>
+        <p>&copy; 2026 Balochistan Explorer. All rights reserved.</p>
+    </footer>
+
+    <script>
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

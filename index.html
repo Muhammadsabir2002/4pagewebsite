@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balochistan Cities - Explore Khuzdar, Kalat, Quetta & Gwadar</title>
+    <link rel="stylesheet" href="syle.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Balochistan Explorer</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="khuzdar.html">Khuzdar</a></li>
+                <li><a href="kalat.html">Kalat</a></li>
+                <li><a href="quetta.html">Quetta</a></li>
+                <li><a href="gawadar.html">Gwadar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>Discover Balochistan's Gems</h1>
+            <p>Explore the rich culture, stunning landscapes, and vibrant cities of Khuzdar, Kalat, Quetta, and Gwadar</p>
+        </div>
+    </section>
+
+    <section class="container cities-grid">
+        <a href="khuzdar.html" class="city-card">
+            <div class="city-image" style="background-image: url('khuzdar.jpg')">
+                <div class="city-overlay">
+                    <h3>Khuzdar</h3>
+                </div>
+            </div>
+        </a>
+        
+        <a href="kalat.html" class="city-card">
+            <div class="city-image" style="background-image: url(kalat.jpg)">
+                <div class="city-overlay">
+                    <h3>Kalat</h3>
+                </div>
+            </div>
+        </a>
+        
+        <a href="quetta.html" class="city-card">
+            <div class="city-image" style="background-image: url('quetta.jpg')">
+                <div class="city-overlay">
+                    <h3>Quetta</h3>
+                </div>
+            </div>
+        </a>
+        
+        <a href="gwadar.html" class="city-card">
+            <div class="city-image" style="background-image: url(gawader.jpg)">
+                <div class="city-overlay">
+                    <h3>Gwadar</h3>
+                </div>
+            </div>
+        </a>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <h4>Explore Balochistan</h4>
+                <p>Discover the beauty and culture of Pakistan's largest province</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <p><a href="khuzdar.html" style="color: #ffd700;">Khuzdar</a></p>
+                <p><a href="kalat.html" style="color: #ffd700;">Kalat</a></p>
+            </div>
+        </div>
+        <p>&copy; 2026 Balochistan Explorer. All rights reserved.</p>
+    </footer>
+
+    <script>
+    
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
